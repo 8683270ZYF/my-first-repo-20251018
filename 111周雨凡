@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<link href="css/zyf.css" type= "text/css" rel="stylesheet"/>
+		<style type="text/css">
+			.xx1{
+				color: red;
+				font-weight: 900;
+				font-size: 60px;
+			}
+			span{
+				color:gold;
+				font-weight: 800;
+				font-size:40px;
+			}
+			*{font-family: 宋体;font-size:16px;}
+		
+		</style>
+		<style type="text/css">
+			@import url(css/zyf1.css);
+		</style>
+	</head>
+	<body>
+		<p>
+		<span style="color: aqua;font-weight: 900;font-size: 60px;">G</span>
+			<span class="xx1">o</span>
+			<span id="xx2">o</span>
+			<span>g</span>
+			le
+		</p>
+	</body>
+</html>
